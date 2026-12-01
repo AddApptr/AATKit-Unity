@@ -20,7 +20,7 @@ let package = Package(
     ],
     dependencies: [
         // Mark: Dependencies Begin
-        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0-beta1"),
+        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0"),
         // Mark: Dependencies End
     ],
     // Mark: Targets
@@ -39,18 +39,18 @@ let package = Package(
         // Mark: Binary Targets
         .binaryTarget(
             name: "AATUnityAdapter",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/AATUnityAdapter.zip",
-            checksum: "43c5391cb2995aca38de554df9de64f35ac804cc5e7c6a0b0e7b9be20174de27"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/AATUnityAdapter.zip",
+            checksum: "f3ed71701b0d05bdeb5056f428a2a311227e2cde4dbc3f05446bfb9b06a5c2de"
         ),
         .binaryTarget(
             name: "AATUnityAds",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/UnityAds.zip",
-            checksum: "b81c0275e9bb9a5505fe379a5d4c8b7487b71c5e23972f0c1c035ca250f068c7"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/UnityAds.zip",
+            checksum: "f0c5bdde676f9962fbf6bf4f4b27fa65d1e3f0f3b16869727d118344d91d50fa"
         ),
         .binaryTarget(
             name: "AATUnityCoherenceLib",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/UnityCoherenceLib.zip",
-            checksum: "0a51999089fb88a57b39bd1eb22f86a651c4f59bc238b8c68a0e9b67442160a8"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/UnityCoherenceLib.zip",
+            checksum: "73b65f1728458e333ed750656c3c8527b17cc808ec828d849ac3a87c9b66d2d8"
         ),
     ]
 )
